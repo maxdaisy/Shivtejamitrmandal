@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शिवतेजा मित्रमंडळ, कलमठ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #050505;
+            overflow-x: hidden;
+            color: white;
+        }
+
+        /* Animated Background Particles Effect */
+        .bg-animate {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, #1a0f00 0%, #000000 100%);
+            z-index: -1;
+        }
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        /* Main Card Style */
+        .profile-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 140, 0, 0.2);
+            padding: 40px 30px;
+            border-radius: 30px;
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+
+        /* Logo Animation */
+        .logo {
+            width: 140px;
+            height: 140px;
+            object-fit: contain;
+            border-radius: 50%;
+            border: 3px solid var(--primary-orange);
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 15px #FF8C00);
+            transition: transform 0.5s ease;
+        }
+
+        .logo:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        h1 {
+            color: #FF8C00;
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .description-box {
+            background: rgba(255, 140, 0, 0.1);
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            font-size: 0.95rem;
+            border: 1px dashed rgba(255, 140, 0, 0.3);
+            line-height: 1.6;
+        }
+
+        /* Buttons Styling */
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-item {
+            display: block;
+            padding: 16px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .insta { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: white; }
+        .fb { background: #1877F2; color: white; }
+        .yt { background: #FF0000; color: white; }
+
+        .link-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 140, 0, 0.3);
+            filter: brightness(1.2);
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #FF8C00;
+            text-shadow: 0 0 10px rgba(255, 140, 0, 0.5);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-animate"></div>
+
+    <div class="container">
+        <div class="profile-card">
+            <img src="IMG_20260212_193331_414.jpg" alt="शिवतेजा लोगो" class="logo">
+
+            <h1>शिवतेजा मित्रमंडळ, कलमठ</h1>
+
+            <div class="description-box">
+                आमचे मंडळ सांस्कृतिक वारसा आणि परंपरा जोपासण्यासाठी समर्पित आहे. भक्ती, शक्ती आणि एकतेच्या या प्रवासात आमच्याशी नक्की जोडून घ्या.
+            </div>
+
+            <div class="links-wrapper">
+                <a href="https://www.instagram.com/shivteja_mitrmandal?igsh=MXEzeGs4bG1kZDh6eQ==" class="link-item insta" target="_blank">
+                    Follow on Instagram
+                </a>
+                <a href="https://www.facebook.com/share/1PZiHfAwdZ/" class="link-item fb" target="_blank">
+                    Like on Facebook
+                </a>
+                <a href="https://youtube.com/@shivteja2860?si=5hZKN6u6n7Vt29xu" class="link-item yt" target="_blank">
+                    Subscribe on YouTube
+                </a>
+            </div>
+
+            <div class="footer">
+                ॥ जय शिवराय ॥
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
